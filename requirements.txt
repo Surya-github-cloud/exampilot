@@ -1,0 +1,7 @@
+PySide6>=6.8,<6.9  # 6.8 LTS: supports Windows 10 1809+ and Windows 11
+google-genai>=3.9,<4
+httpx2
+opencv-python-headless>=4.11,<6
+Pillow>=11
+pytesseract>=0.3.13
+keyring>=25
